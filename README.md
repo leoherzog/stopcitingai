@@ -8,7 +8,7 @@ If the sender cited a specific AI model, add the `?ai=` query parameter to your 
 https://stopcitingai.com/?ai=Copilot
 ```
 
-Thanks to [Pico.css](https://picocss.com/) for the style, layout, responsiveness, and light/dark mode support.
+Thanks to [femto](https://github.com/leoherzog/femto) for the style, layout, responsiveness, and light/dark mode support.
 
 ## Contributing
 

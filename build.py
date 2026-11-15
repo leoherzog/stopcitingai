@@ -164,7 +164,7 @@ def build():
         fonts[font_key] = load_font_base64(root / config['file'])
 
     # Load assets to inline
-    pico_css = (root / 'pico.min.css').read_text(encoding='utf-8')
+    pico_css = (root / 'femto.min.css').read_text(encoding='utf-8')
     lang_js = (root / 'lang.js').read_text(encoding='utf-8')
 
     # Fetch contributors and stargazers for the footer thanks widget.

@@ -19,6 +19,9 @@
     <meta property="og:image:width" content="3000" />
     <meta property="og:image:height" content="1500" />
     <meta property="og:locale" content="{{ locale }}" />
+{%- for l in languages if l.locale != locale %}
+    <meta property="og:locale:alternate" content="{{ l.locale }}" />
+{%- endfor %}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="{{ strings.meta_title }}" />
     <meta name="twitter:description" content="{{ strings.twitter_description }}" />

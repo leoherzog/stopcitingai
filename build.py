@@ -186,6 +186,7 @@ def build():
         languages.append({
             'code': data['lang'],
             'name': data['language_name'],
+            'locale': data['locale'],
             'url': page_url(data['lang']),
         })
 

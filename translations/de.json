@@ -35,7 +35,7 @@
     "imagine_heading": "Stell dir vor, eine Person hat tausende Bücher gelesen, aber kann sich nicht erinnern, wo sie was gelesen hat.",
     "good_at_label": "Worin könnte diese Person <mark>gut</mark> sein?",
     "bad_at_label": "Worin könnte diese Person <mark class=\"no\">schlecht</mark> sein?",
-    "example_prompt_label": "Prompt-Beispiele",
+    "example_prompt_label": "Prompt-Beispiel",
     "good_prompts": [
       "Hilf mir, Ideen dazu zu brainstormen.",
       "Was sind typische Lösungsansätze dafür?",

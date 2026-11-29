@@ -33,11 +33,11 @@
 {%- endfor %}
     <link rel="alternate" hreflang="x-default" href="{{ site_url }}/" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+{%- set website_id = site_url ~ '/#website' %}
+{%- set person_id = 'https://herzog.tech/#person' %}
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-{%- set website_id = site_url ~ '/#website' %}
-{%- set person_id = 'https://herzog.tech/#person' %}
         "@graph": [
           {
             "@type": "WebSite",
@@ -184,7 +184,7 @@
         </p>
         {% for prompt in strings.good_prompts %}
         <fieldset role="group" aria-label="{{ strings.example_prompt_label }}" disabled>
-          <textarea aria-label="Example {{ loop.index }}: {{ prompt }}"{% if loop.first %} cols="2"{% endif %} readonly>{{ prompt }}</textarea>
+          <textarea aria-label="{{ strings.example_prompt_label }} {{ loop.index }}: {{ prompt }}"{% if loop.first %} cols="2"{% endif %} readonly>{{ prompt }}</textarea>
           <input type="submit" value="↑" aria-hidden="true" disabled />
         </fieldset>
         {% endfor %}
@@ -194,7 +194,7 @@
         </p>
         {% for prompt in strings.bad_prompts %}
         <fieldset role="group" aria-label="{{ strings.example_prompt_label }}" disabled>
-          <textarea aria-label="Example {{ loop.index }}: {{ prompt }}" readonly>{{ prompt }}</textarea>
+          <textarea aria-label="{{ strings.example_prompt_label }} {{ loop.index }}: {{ prompt }}" readonly>{{ prompt }}</textarea>
           <input type="submit" value="↑" class="no" aria-hidden="true" />
         </fieldset>
         {% endfor %}

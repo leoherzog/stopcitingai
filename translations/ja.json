@@ -21,10 +21,10 @@
     "Perplexity"
   ],
   "strings": {
-    "meta_title": "AIを引用するのはやめよう",
-    "meta_description": "「でもChatGPTはこう言ってて……」への返答",
+    "meta_title": "AIを引用するのはやめよう：ChatGPTは情報源ではない",
+    "meta_description": "「でもChatGPTはこう言ってて……」への返答。ChatGPT、Claude、Geminiの答えが事実ではない理由と、AIチャットボットが本当に得意なこと・苦手なことを解説。",
     "og_image_alt": "ロボットと吹き出しの上に禁止マークが描かれ、その横に「But ChatGPT said」と書かれている",
-    "twitter_description": "「でもChatGPTはこう言ってて……」への返答",
+    "twitter_description": "「でもChatGPTはこう言ってて……」への返答。ChatGPT、Claude、Geminiの答えが事実ではない理由と、AIチャットボットが本当に得意なこと・苦手なことを解説。",
     "twitter_image_alt": "ロボットと吹き出しの上に禁止マークが描かれ、その横に「But ChatGPT said」と書かれている",
     "toggle_theme_label": "ライトモードとダークモードを切り替える",
     "but_ai_said": "「でも{ai}はこう言ってて……」",

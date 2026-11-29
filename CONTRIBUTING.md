@@ -36,6 +36,7 @@ Edit your new JSON file:
   - Japanese: `「corner brackets」`
 - Keep HTML tags like `<mark>`, `<em>`, `<strong>` in place.
 - The `og_image_alt` and `twitter_image_alt` should describe the social sharing image in your language.
+- Keep `meta_title` under about 60 characters and `meta_description` at about 140 to 160, or roughly half that in Chinese and Japanese. Neither may contain straight double quotes (`"`) or `{ai}`.
 
 ## 4. Build and Preview
 

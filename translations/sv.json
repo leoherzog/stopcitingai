@@ -21,10 +21,10 @@
     "Perplexity"
   ],
   "strings": {
-    "meta_title": "Sluta använda AI som källa",
-    "meta_description": "Ett svar på ”Men ChatGPT sa ju…”",
+    "meta_title": "Sluta använda AI som källa: ChatGPT är ingen källa",
+    "meta_description": "Ett svar på ”Men ChatGPT sa ju…”: varför det ChatGPT, Claude och Gemini säger inte är fakta, och vad AI-chattbotar faktiskt är bra och dåliga på.",
     "og_image_alt": "En robot och en pratbubbla med en förbudssymbol över och texten ”Men ChatGPT sa ju”",
-    "twitter_description": "Ett svar på ”Men ChatGPT sa ju…”",
+    "twitter_description": "Ett svar på ”Men ChatGPT sa ju…”: varför det ChatGPT, Claude och Gemini säger inte är fakta, och vad AI-chattbotar faktiskt är bra och dåliga på.",
     "twitter_image_alt": "En robot och en pratbubbla med en förbudssymbol över och texten ”Men ChatGPT sa ju…”",
     "toggle_theme_label": "Växla mellan ljust och mörkt läge",
     "but_ai_said": "&ldquo;Men {ai} sa ju…&rdquo;",

@@ -21,10 +21,10 @@
     "Perplexity"
   ],
   "strings": {
-    "meta_title": "Stop met het citeren van AI",
-    "meta_description": "Een antwoord op ‘Maar ChatGPT zei dat…’",
+    "meta_title": "Stop met het citeren van AI: ChatGPT is geen bron",
+    "meta_description": "Een antwoord op ‘Maar ChatGPT zei dat…’: waarom uitspraken van ChatGPT, Claude en Gemini geen feiten zijn, en wat AI-chatbots wél en niet goed kunnen.",
     "og_image_alt": "Een robot en tekstballon met een ‘verboden’ cirkel er omheen en de tekst ‘Maar ChatGPT zei dat…’",
-    "twitter_description": "Een antwoord op ‘Maar ChatGPT zei dat…’",
+    "twitter_description": "Een antwoord op ‘Maar ChatGPT zei dat…’: waarom uitspraken van ChatGPT, Claude en Gemini geen feiten zijn, en wat AI-chatbots wél en niet goed kunnen.",
     "twitter_image_alt": "Een robot en tekstballon met een ‘verboden’ cirkel er omheen en de tekst ‘Maar ChatGPT zei dat…’",
     "toggle_theme_label": "Schakel tussen lichte en donkere modus",
     "but_ai_said": "&ldquo;Maar {ai} zei dat…&rdquo;",

@@ -21,10 +21,10 @@
     "Perplexity"
   ],
   "strings": {
-    "meta_title": "Arrêtez de Citer l'IA",
-    "meta_description": "Une réponse à « Mais ChatGPT a dit… »",
+    "meta_title": "Arrêtez de Citer l'IA : ChatGPT N'est Pas une Source",
+    "meta_description": "Une réponse à « Mais ChatGPT a dit… » : pourquoi ce que dit ChatGPT, Claude ou Gemini n’est pas un fait, et ce que les robots conversationnels font bien ou mal.",
     "og_image_alt": "Un robot et une bulle de parole barrée et le texte « Mais ChatGPT a dit »",
-    "twitter_description": "Une réponse à « Mais ChatGPT a dit… »",
+    "twitter_description": "Une réponse à « Mais ChatGPT a dit… » : pourquoi ce que dit ChatGPT, Claude ou Gemini n’est pas un fait, et ce que les robots conversationnels font bien ou mal.",
     "twitter_image_alt": "Un robot et une bulle de parole barrée et le texte « Mais ChatGPT a dit… »",
     "toggle_theme_label": "Basculer entre le mode clair et sombre",
     "but_ai_said": "« Mais {ai} a dit… »",

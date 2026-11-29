@@ -25,10 +25,10 @@
     "智谱清言"
   ],
   "strings": {
-    "meta_title": "停止引用 AI",
-    "meta_description": "对“但是 ChatGPT 说...”的回应",
+    "meta_title": "停止引用 AI：ChatGPT 不是信息来源",
+    "meta_description": "对“但是 ChatGPT 说...”的回应。为什么 ChatGPT、Claude 和 Gemini 的回答不是事实？AI 聊天机器人到底擅长什么、不擅长什么？",
     "og_image_alt": "一个机器人和消息气泡，上面有一个以圆圈斜划的“ban”，附带文字“但是 ChatGPT 说”",
-    "twitter_description": "对“但是 ChatGPT 说...”的回应",
+    "twitter_description": "对“但是 ChatGPT 说...”的回应。为什么 ChatGPT、Claude 和 Gemini 的回答不是事实？AI 聊天机器人到底擅长什么、不擅长什么？",
     "twitter_image_alt": "一个机器人和消息气泡，上面有一个以圆圈斜划的“ban”，附带文字“但是 ChatGPT 说”",
     "toggle_theme_label": "切换浅色或深色模式",
     "but_ai_said": "&ldquo;但是 {ai} 说…&rdquo;",

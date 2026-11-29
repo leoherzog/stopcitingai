@@ -21,10 +21,10 @@
     "Perplexity"
   ],
   "strings": {
-    "meta_title": "Кончайте ссылаться на ИИ",
-    "meta_description": "Ответ на «Но ChatGPT сказал…»",
+    "meta_title": "Кончайте ссылаться на ИИ: ChatGPT не источник",
+    "meta_description": "Ответ на «Но ChatGPT сказал…»: почему ответы ChatGPT, Claude и Gemini не являются фактами и в чём чат-боты с ИИ на самом деле хороши, а в чём плохи.",
     "og_image_alt": "A robot and speech bubble with a 'ban' circle-slash over it and the text 'But ChatGPT said'",
-    "twitter_description": "Ответ на «Но ChatGPT сказал…»",
+    "twitter_description": "Ответ на «Но ChatGPT сказал…»: почему ответы ChatGPT, Claude и Gemini не являются фактами и в чём чат-боты с ИИ на самом деле хороши, а в чём плохи.",
     "twitter_image_alt": "A robot and speech bubble with a 'ban' circle-slash over it and the text 'But ChatGPT said…'",
     "toggle_theme_label": "Переключить между светлой и тёмной темой",
     "but_ai_said": "«Но {ai} сказал…»",

@@ -21,10 +21,10 @@
     "Perplexity"
   ],
   "strings": {
-    "meta_title": "Hör auf KI zu zitieren",
-    "meta_description": "Eine Antwort auf ‘Aber ChatGPT hat gesagt…’",
+    "meta_title": "Hör auf KI zu zitieren: ChatGPT ist keine Quelle",
+    "meta_description": "Eine Antwort auf ‘Aber ChatGPT hat gesagt…’: warum Aussagen von ChatGPT, Claude und Gemini keine Fakten sind und was KI-Chatbots gut können und was nicht.",
     "og_image_alt": "Ein Roboter mit Sprechblase auf einem 'Verboten'-Schild, daneben der englische Text 'But ChatGPT said...'",
-    "twitter_description": "Eine Antwort auf ‘Aber ChatGPT hat gesagt…'",
+    "twitter_description": "Eine Antwort auf ‘Aber ChatGPT hat gesagt…’: warum Aussagen von ChatGPT, Claude und Gemini keine Fakten sind und was KI-Chatbots gut können und was nicht.",
     "twitter_image_alt": "Ein Roboter mit Sprechblase auf einem 'Verboten'-Schild, daneben der englische Text 'But ChatGPT said...'",
     "toggle_theme_label": "Zwischen dark- und light-Modus umschalten",
     "but_ai_said": "&ldquo;Aber {ai} hat gesagt…&rdquo;",

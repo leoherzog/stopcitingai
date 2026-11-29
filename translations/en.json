@@ -21,10 +21,10 @@
     "Perplexity"
   ],
   "strings": {
-    "meta_title": "Stop Citing AI",
-    "meta_description": "A response to ‘But ChatGPT said…’",
+    "meta_title": "Stop Citing AI: ChatGPT Is Not a Source",
+    "meta_description": "A response to “But ChatGPT said…”: why answers from ChatGPT, Claude, and Gemini aren’t facts, and what AI chatbots are actually good and bad at.",
     "og_image_alt": "A robot and speech bubble with a 'ban' circle-slash over it and the text 'But ChatGPT said'",
-    "twitter_description": "A response to 'But ChatGPT said…'",
+    "twitter_description": "A response to “But ChatGPT said…”: why answers from ChatGPT, Claude, and Gemini aren’t facts, and what AI chatbots are actually good and bad at.",
     "twitter_image_alt": "A robot and speech bubble with a 'ban' circle-slash over it and the text 'But ChatGPT said…'",
     "toggle_theme_label": "Toggle between light and dark mode",
     "but_ai_said": "&ldquo;But {ai} Said…&rdquo;",

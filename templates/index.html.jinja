@@ -114,6 +114,11 @@
       h2:only-child {
         margin: 0;
       }
+      .sent-here { /* femto's h1 look on an h2, so .intro stays the only h1 */
+        --femto-font-size: 2rem;
+        --femto-line-height: 1.125;
+        --femto-color: var(--femto-h1-color);
+      }
       fieldset[disabled],
       fieldset[disabled] > * {
         height: auto;
@@ -160,7 +165,7 @@
     <main class="container">
       <h1 class="centered intro">{{ strings.but_ai_said | safe }}</h1>
       <article>
-        <h1>{{ strings.sent_here_because | safe }}</h1>
+        <h2 class="sent-here">{{ strings.sent_here_because | safe }}</h2>
       </article>
       <article>
         <h2>{{ strings.not_facts_heading }}</h2>

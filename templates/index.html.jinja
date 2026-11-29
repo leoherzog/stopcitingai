@@ -12,6 +12,7 @@
     <meta property="og:description" content="{{ strings.meta_description }}" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="{{ page_url }}" />
+    <meta property="og:site_name" content="Stop Citing AI" />
     <meta property="og:image" content="https://stopcitingai.com/social.png" />
     <meta property="og:image:alt" content="{{ strings.og_image_alt }}" />
     <meta property="og:image:type" content="image/png" />
@@ -32,23 +33,41 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebPage",
-        "url": {{ page_url | tojson }},
-        "name": {{ strings.meta_title | tojson }},
-        "description": {{ strings.meta_description | tojson }},
-        "inLanguage": {{ lang | tojson }},
-        "image": "{{ site_url }}/social.png",
-        "isPartOf": {
-          "@type": "WebSite",
-          "url": "{{ site_url }}/",
-          "name": "Stop Citing AI",
-          "inLanguage": {{ languages | map(attribute='code') | list | tojson }}
-        },
-        "author": {
-          "@type": "Person",
-          "name": "Leo Herzog",
-          "url": "https://herzog.tech"
-        }
+{%- set website_id = site_url ~ '/#website' %}
+{%- set person_id = 'https://herzog.tech/#person' %}
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": {{ website_id | tojson }},
+            "url": {{ (site_url ~ '/') | tojson }},
+            "name": "Stop Citing AI",
+            "alternateName": ["StopCitingAI", "stopcitingai.com"],
+            "inLanguage": {{ languages | map(attribute='code') | list | tojson }},
+            "author": { "@id": {{ person_id | tojson }} }
+          },
+          {
+            "@type": "WebPage",
+            "@id": {{ (page_url ~ '#webpage') | tojson }},
+            "url": {{ page_url | tojson }},
+            "name": {{ strings.meta_title | tojson }},
+            "description": {{ strings.meta_description | tojson }},
+            "inLanguage": {{ lang | tojson }},
+            "image": {{ (site_url ~ '/social.png') | tojson }},
+            "isPartOf": { "@id": {{ website_id | tojson }} },
+            "author": { "@id": {{ person_id | tojson }} }
+          },
+          {
+            "@type": "Person",
+            "@id": {{ person_id | tojson }},
+            "name": "Leo Herzog",
+            "url": "https://herzog.tech",
+            "sameAs": [
+              "https://mastodon.social/@herzog",
+              "https://github.com/leoherzog",
+              "https://www.linkedin.com/in/leoherzog"
+            ]
+          }
+        ]
       }
     </script>
     <style>
